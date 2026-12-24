@@ -4,20 +4,8 @@
   "description": "The SuperInstance mesh: cross-repo semantic crosswalks and the Poly-GAN bazaar where minds trade patch-samples of bred logic.",
   "type": "module",
   "main": "mesh/crosswalk.mjs",
-  "exports": {
-    ".": "./src/index.mjs",
-    "./loom": "./src/loom.mjs",
-    "./forge": "./src/forge.mjs",
-    "./breeder": "./src/breeder.mjs",
-    "./receipts": "./src/receipts.mjs",
-    "./engine-lib": "./src/engine_lib.mjs"
-  },
-  "bin": {
-    "loom": "bin/loom.mjs"
-  },
   "scripts": {
-    "test": "node test/smoke.mjs",
-    "example": "node bin/loom.mjs run examples/witness-fnv.mjs --gens 12 --seed 7"
+    "test": "node mesh/crosswalk.mjs && node mesh/bazaar.mjs"
   },
   "keywords": [
     "gan",

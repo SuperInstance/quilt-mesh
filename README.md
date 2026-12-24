@@ -19,12 +19,18 @@ verified: 2026-09-26
 Two instruments, both runnable right now with zero keys and zero network:
 
 ```bash
+git clone https://github.com/SuperInstance/quilt-mesh
+cd quilt-mesh
+npm install
 node mesh/crosswalk.mjs   # quilt-canary × loom witness: ASCII agreement proven
                           # byte-exact (8/8), unicode domain boundary pinned (4/4),
                           # bred elites judged against the fleet standard
 node mesh/bazaar.mjs      # the Poly-GAN: two doctrinal minds breed, trade,
                           # weave — bloodline coverage 2→3 per mind, solo cap 2
 ```
+
+`src/lib.rs` is a separate design sketch of a broker-less, CRDT-style mesh
+protocol for cells; it is not wired to either instrument.
 
 Read [ECOSYSTEM.md](ECOSYSTEM.md) for the mesh map of the hundred-repo fleet,
 and [POLY-GAN.md](POLY-GAN.md) for the trade protocol and the v1 lesson
